@@ -1,0 +1,20 @@
+[project]
+name = "jtm-mobile"
+version = "2026.1.0"
+description = "JTM Jismoniy Tayyorgarlik Monitoring"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=0.24.0",
+    "python-docx>=1.1.0",
+    "openpyxl>=3.1.0",
+]
+
+[tool.flet]
+org = "uz.jtm"
+product = "JTM"
+company = "USTYURT"
+project = "jtm_monitoring"
+
+[tool.flet.app]
+path = "."
+include = ["JTM.py", "normativlar_bundle.py", "assets"]

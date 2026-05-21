@@ -1,0 +1,14 @@
+
+21:51:36 === JTM APK BUILD ===
+21:51:37 Python: Python 3.14.5
+21:51:37 Kutubxonalar o'rnatilmoqda...
+21:51:38 Flet: 
+21:51:38 OGOHLANTIRISH: Flutter topilmadi!
+21:51:38   https://flutter.dev/docs/get-started/install/windows
+21:51:38   Android Studio + SDK ham kerak.
+21:51:38   Flutter o'rnatgach PATH ga qo'shing va skriptni qayta ishga tushiring.
+21:51:38 build_assets.py...
+21:51:38 Yozildi: C:\Users\user\Desktop\JTM_mobile\normativlar_bundle.py (24504 bayt)
+21:51:38 flet build apk boshlandi (5-15 daqiqa)...
+21:51:38 === APK TOPILMADI ===
+21:51:38 build_log.txt ni tekshiring.

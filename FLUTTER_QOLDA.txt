@@ -1,0 +1,34 @@
+FLUTTER O'RNATILMAGAN BO'LSA — QO'LDA (5 DAQIQA)
+=============================================
+
+A) AVTOMATIK (tavsiya)
+   Desktop\JTM_mobile\FLUTTER_ORNAT.bat  — ikki marta bosing
+   Keyin YANGI PowerShell:  flutter --version
+
+B) QO'LDA
+
+   1. Загрузки (Downloads) da:
+      flutter_windows_3.4.0-stable\flutter
+      papkani KO'RING (ichida "bin" bor)
+
+   2. "flutter" papkani KESIB (Ctrl+X)
+      C:\  diskiga QO'YING (Ctrl+V)
+      Natija: C:\flutter\bin\flutter.bat
+
+   3. PATH:
+      Win+R → sysdm.cpl → Enter
+      Дополнительно → Переменные среды
+      Path (Пользователь) → Изменить → Создать
+      C:\flutter\bin
+      OK → OK
+
+   4. YANGI PowerShell:
+      flutter --version
+
+   5. Android Studio SDK o'rnatilgan bo'lsa:
+      flutter doctor
+      flutter doctor --android-licenses
+
+C) ZIP YO'Q BO'LSA
+   https://storage.googleapis.com/flutter_infra_release/releases/stable/windows/flutter_windows_3.24.5-stable.zip
+   (yoki docs.flutter.dev dan eng yangi stable)
